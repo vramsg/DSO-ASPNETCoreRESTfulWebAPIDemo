@@ -1,0 +1,6 @@
+@ASPNCoreWebAPIDemo_HostAddress = http://localhost:5258
+
+GET {{ASPNCoreWebAPIDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
